@@ -1,4 +1,6 @@
-How can publicly observable drug-pricing data be used to monitor outcomes relevant to PBM antitrust remedies? This project aims to explore this question. 
+How can publicly observable drug-pricing data be used to monitor outcomes relevant to PBM antitrust remedies? 
+
+This project examines observable public NADAC Data (National Average Drug Acquisition Cost Data from Medicaid) to create a data viewer of relevant observable metrics significant for understanding the effectiveness of the PBM remedies.    
 
 In 2026, the FTC negotiated a series of settlements with the country's largest pbms (Pharmacy Benefit Managers). Express Scripts was settled in Febuary, Caremark was settled in July, and the case against Optum RX is winding down as a settlement is being reviewed. 
 
@@ -20,5 +22,15 @@ The remedies aim to correct for issues raised in the FTC's original 2024 PBM com
 3. Unfair Exploitative Cost Shifting onto patients whose costs are based on WAC / unrebated list price, causing "substantial injury to consumers"
 4. Vertical integration (though less directly mentioned)
 
+This project examines observable public NADAC Data (National Average Drug Acquisition Cost Data from Medicaid) to create a data viewer of relevant observable metrics significant for understanding the effectiveness of the PBM remedies, relative to the FTC's initial anticompetitive concerns.  
 
-   
+NADAC provides data for:
+1. Acquisition Costs per Unit
+2. Changes in Aquisition Costs over time
+
+Data not available to the public includes:
+1. Manufacturer specific rebates
+2. PBM profit margins
+3. Commercial Pharmacy Reimbursement
+
+
