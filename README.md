@@ -1,3 +1,5 @@
+How can publicly observable drug-pricing data be used to monitor outcomes relevant to PBM antitrust remedies? This project aims to explore this question. 
+
 In 2026, the FTC negotiated a series of settlements with the country's largest pbms (Pharmacy Benefit Managers). Express Scripts was settled in Febuary, Caremark was settled in July, and the case against Optum RX is winding down as a settlement is being reviewed. 
 
 The antitrust settlements provide a series of _conduct_remedies to competitive harm, including:
@@ -12,3 +14,11 @@ The antitrust settlements provide a series of _conduct_remedies to competitive h
    
 The ESI (Express Scripts Inc) and Caremark settlements slightly differ, with additional remedies for ESI's Patient Assurance Program, but these central conduct remedies are shared across both settlements. 
 
+The remedies aim to correct for issues raised in the FTC's original 2024 PBM complaint (centered on insulin), in which it raised anticompetitive concerns including:
+1. Unfair competition and malincentives from rebate pricing structures
+2. Unfair formulary exclusion of Low WAC / list price Insulin products
+3. Unfair Exploitative Cost Shifting onto patients whose costs are based on WAC / unrebated list price, causing "substantial injury to consumers"
+4. Vertical integration (though less directly mentioned)
+
+
+   
